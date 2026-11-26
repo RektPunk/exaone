@@ -8,9 +8,9 @@ An unofficial Python client for the [EXAONE API Platform](https://docs.exaone.ai
 ## Install
 
 ```bash
-uv add git+https://github.com/RektPunk/exaone.git
+uv add exaone
 # or
-pip install git+https://github.com/RektPunk/exaone.git
+pip install exaone
 ```
 
 ## Set your API key
