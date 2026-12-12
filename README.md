@@ -1,4 +1,6 @@
-# exaone
+<div style="text-align: center;">
+  <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=0047AB&text=exaone&height=120&fontSize=90"/>
+</div>
 
 An unofficial Python client for the [EXAONE API Platform](https://docs.exaone.ai/en/docs/overview), with sync and async access to its endpoints.
 
